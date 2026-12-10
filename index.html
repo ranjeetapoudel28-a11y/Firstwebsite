@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RANJU GYM — Strength, Conditioning & Athletic Performance</title>
+  <meta name="description" content="Ranju Gym is a premier strength, conditioning, and athletic performance facility. Join today for world-class coaching, Olympic lifting platforms, and high-energy group classes." />
+  <link rel="icon" type="image/svg+xml" href="assets/ranju-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Ranju Gym Home">
+        <img src="assets/ranju-logo.svg" alt="Ranju Gym Logo" class="brand-logo" width="44" height="44" />
+        <div class="brand-text">
+          <span class="brand-name">RANJU GYM</span>
+          <span class="brand-tag">STRENGTH &amp; CONDITIONING</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#programs">Programs</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#coaches">Coaches</a>
+        <a href="#pricing">Membership</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="trial" data-plan="7-Day Free Trial">
+          Book Free Trial
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#programs" class="drawer-link">Programs</a>
+      <a href="#schedule" class="drawer-link">Schedule</a>
+      <a href="#coaches" class="drawer-link">Coaches</a>
+      <a href="#pricing" class="drawer-link">Membership</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+      <button type="button" class="btn btn-primary btn-full drawer-cta" data-open-modal="trial" data-plan="7-Day Free Trial">
+        Claim 7-Day Free Pass
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-gym.jpg" alt="Ranju Gym interior with squat racks, barbells, and warm atmospheric lighting" class="hero-bg" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow">
+          <span class="pulse-dot"></span>
+          <span>OPEN DAILY 5:00 AM – 11:00 PM</span>
+        </div>
+
+        <h1 class="hero-title">
+          FORGE IRON.<br />
+          <span class="text-gradient">OWN YOUR PRIME.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Welcome to <strong>Ranju Gym</strong>—an 18,000 sq ft training sanctuary engineered for raw strength, metabolic conditioning, and unbreakable discipline.
+        </p>
+
+        <div class="hero-cta-group">
+          <button type="button" class="btn btn-primary btn-lg" data-open-modal="trial" data-plan="7-Day Free Trial">
+            Start 7-Day Free Pass
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <a href="#programs" class="btn btn-ghost btn-lg">Explore Programs</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">18,000</span>
+            <span class="stat-label">Sq Ft Floor</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value">12</span>
+            <span class="stat-label">Competition Racks</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value">40+</span>
+            <span class="stat-label">Weekly Classes</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value">4.9★</span>
+            <span class="stat-label">Member Rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand & Logo Showcase Strip -->
+    <section class="brand-strip" aria-label="Facility Highlights">
+      <div class="container strip-grid">
+        <div class="strip-badge">
+          <img src="assets/ranju-logo.svg" alt="Ranju Gym Crest" width="52" height="52" />
+          <div>
+            <h2>BUILT FOR REAL PROGRESS</h2>
+            <p>Competition-calibrated barbells, sled turf, recovery lounge &amp; certified coaching.</p>
+          </div>
+        </div>
+        <div class="strip-pillars">
+          <div class="pillar"><span class="pillar-num">01</span> Eleiko &amp; Rogue Plates</div>
+          <div class="pillar"><span class="pillar-num">02</span> 40m Indoor Sprint Turf</div>
+          <div class="pillar"><span class="pillar-num">03</span> Infrared Sauna &amp; Cold Plunge</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Training Programs Section -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">TRAINING DISCIPLINES</span>
+            <h2 class="section-title">ENGINEERED PROGRAMS</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter training programs">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-filter="strength" role="tab" aria-selected="false">Strength</button>
+            <button type="button" class="filter-tab" data-filter="conditioning" role="tab" aria-selected="false">Conditioning</button>
+            <button type="button" class="filter-tab" data-filter="recovery" role="tab" aria-selected="false">Combat &amp; Mobility</button>
+          </div>
+        </div>
+
+        <div class="programs-layout">
+          <div class="programs-grid" id="programsGrid">
+            <article class="program-card" data-category="strength">
+              <div class="program-top">
+                <span class="program-badge">Strength</span>
+                <span class="program-meta">60 MIN • ALL LEVELS</span>
+              </div>
+              <h3>Power &amp; Hypertrophy Lab</h3>
+              <p>Structured barbell progression focusing on squat, bench, deadlift, and targeted hypertrophy blocks with velocity tracking.</p>
+              <div class="program-footer">
+                <div class="intensity">
+                  <span>Intensity</span>
+                  <div class="bars"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+                </div>
+                <button type="button" class="link-btn" data-open-modal="trial" data-plan="Power &amp; Hypertrophy Lab">Try Class →</button>
+              </div>
+            </article>
+
+            <article class="program-card" data-category="conditioning">
+              <div class="program-top">
+                <span class="program-badge accent">Conditioning</span>
+                <span class="program-meta">45 MIN • HIGH OUTPUT</span>
+              </div>
+              <h3>Ranju Forge HIIT</h3>
+              <p>Heart-pounding intervals combining sled pushes, assault bikes, kettlebell complexes, and battle ropes on our turf track.</p>
+              <div class="program-footer">
+                <div class="intensity">
+                  <span>Intensity</span>
+                  <div class="bars"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                </div>
+                <button type="button" class="link-btn" data-open-modal="trial" data-plan="Ranju Forge HIIT">Try Class →</button>
+              </div>
+            </article>
+
+            <article class="program-card" data-category="strength">
+              <div class="program-top">
+                <span class="program-badge">Strength</span>
+                <span class="program-meta">75 MIN • INTERMEDIATE</span>
+              </div>
+              <h3>Olympic Lifting Club</h3>
+              <p>Technical coaching in the snatch and clean &amp; jerk on shock-absorbent platforms, paired with explosive pulls and mobility prep.</p>
+              <div class="program-footer">
+                <div class="intensity">
+                  <span>Intensity</span>
+                  <div class="bars"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+                </div>
+                <button type="button" class="link-btn" data-open-modal="trial" data-plan="Olympic Lifting Club">Try Class →</button>
+              </div>
+            </article>
+
+            <article class="program-card" data-category="recovery">
+              <div class="program-top">
+                <span class="program-badge cool">Combat &amp; Mobility</span>
+                <span class="program-meta">50 MIN • ALL LEVELS</span>
+              </div>
+              <h3>Strike &amp; Footwork Conditioning</h3>
+              <p>Heavy-bag combinations, rotational core power, and shadowboxing drills to sharpen reflexes and torch calories.</p>
+              <div class="program-footer">
+                <div class="intensity">
+                  <span>Intensity</span>
+                  <div class="bars"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+                </div>
+                <button type="button" class="link-btn" data-open-modal="trial" data-plan="Strike &amp; Footwork">Try Class →</button>
+              </div>
+            </article>
+
+            <article class="program-card" data-category="conditioning">
+              <div class="program-top">
+                <span class="program-badge accent">Conditioning</span>
+                <span class="program-meta">55 MIN • TEAM ENERGY</span>
+              </div>
+              <h3>MetCon Turf Engine</h3>
+              <p>Partner-paced circuits across ski ergs, farmer carries, wall balls, and sandbag cleans designed to raise your aerobic ceiling.</p>
+              <div class="program-footer">
+                <div class="intensity">
+                  <span>Intensity</span>
+                  <div class="bars"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                </div>
+                <button type="button" class="link-btn" data-open-modal="trial" data-plan="MetCon Turf Engine">Try Class →</button>
+              </div>
+            </article>
+
+            <article class="program-card" data-category="recovery">
+              <div class="program-top">
+                <span class="program-badge cool">Combat &amp; Mobility</span>
+                <span class="program-meta">45 MIN • RESTORATIVE</span>
+              </div>
+              <h3>Joint Armor &amp; Mobility</h3>
+              <p>End-range strength, hip &amp; thoracic decompression, and breathwork to keep your joints resilient under heavy training loads.</p>
+              <div class="program-footer">
+                <div class="intensity">
+                  <span>Intensity</span>
+                  <div class="bars"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+                </div>
+                <button type="button" class="link-btn" data-open-modal="trial" data-plan="Joint Armor &amp; Mobility">Try Class →</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Facility Visual Feature -->
+          <aside class="zone-showcase">
+            <div class="zone-image-wrap">
+              <img src="assets/training-zone.jpg" alt="Ranju Gym turf conditioning zone with kettlebells and battle ropes" />
+              <div class="zone-caption">
+                <span class="zone-tag">THE TURF &amp; IRON ZONE</span>
+                <h3>Precision Gear. Zero Crowds.</h3>
+                <p>Capped class sizes and dedicated open-gym lifting bays ensure you never wait for a rack or platform.</p>
+              </div>
+            </div>
+
+            <!-- Interactive Goal Matcher -->
+            <div class="goal-finder" id="goalFinder">
+              <span class="section-kicker">QUICK PLAN MATCHER</span>
+              <h3>Find Your Ideal Track</h3>
+              <label for="goalSelect">Primary Goal</label>
+              <select id="goalSelect">
+                <option value="strength">Build Muscle &amp; Raw Strength</option>
+                <option value="fatloss">Fat Loss &amp; High-Energy HIIT</option>
+                <option value="athletic">Athletic Speed &amp; Stamina</option>
+                <option value="longevity">Mobility &amp; Pain-Free Movement</option>
+              </select>
+
+              <label for="daysRange">Training Days / Week: <strong id="daysValue">4 days</strong></label>
+              <input type="range" id="daysRange" min="2" max="6" value="4" />
+
+              <div class="matcher-result" id="matcherResult">
+                <span class="result-label">RECOMMENDED TRACK</span>
+                <strong id="resultTitle">Performance Plan + Power Lab</strong>
+                <p id="resultDesc">4 sessions/week mixing Barbell Hypertrophy and 1 Turf MetCon with recovery sauna access.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly Schedule Section -->
+    <section class="section section-alt" id="schedule">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">LIVE TIMETABLE</span>
+            <h2 class="section-title">WEEKLY CLASS SCHEDULE</h2>
+          </div>
+          <div class="day-pills" id="dayPills" role="tablist" aria-label="Select day of week">
+            <button type="button" class="day-pill active" data-day="mon">Mon</button>
+            <button type="button" class="day-pill" data-day="tue">Tue</button>
+            <button type="button" class="day-pill" data-day="wed">Wed</button>
+            <button type="button" class="day-pill" data-day="thu">Thu</button>
+            <button type="button" class="day-pill" data-day="fri">Fri</button>
+            <button type="button" class="day-pill" data-day="sat">Sat</button>
+            <button type="button" class="day-pill" data-day="sun">Sun</button>
+          </div>
+        </div>
+
+        <div class="schedule-list" id="scheduleList" aria-live="polite">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Coaches Section -->
+    <section class="section" id="coaches">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">ELITE COACHING STAFF</span>
+            <h2 class="section-title">LED BY SPECIALISTS</h2>
+          </div>
+          <p class="section-lead">Every coach at Ranju Gym holds accredited strength, Olympic lifting, or sports performance certifications.</p>
+        </div>
+
+        <div class="coaches-grid">
+          <article class="coach-card">
+            <div class="coach-avatar" aria-hidden="true">RS</div>
+            <div class="coach-info">
+              <span class="coach-role">Founder &amp; Head Strength Coach</span>
+              <h3>Ranju Sharma</h3>
+              <p>Former national powerlifting medalist with 12+ years coaching competitive lifters and everyday athletes to lifetime PRs.</p>
+              <div class="coach-tags">
+                <span>CSCS</span>
+                <span>Powerlifting</span>
+                <span>Biomechanics</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="coach-card">
+            <div class="coach-avatar" aria-hidden="true">AK</div>
+            <div class="coach-info">
+              <span class="coach-role">Conditioning &amp; HIIT Lead</span>
+              <h3>Aarav Kapoor</h3>
+              <p>Specializes in anaerobic capacity, sled work, and metabolic conditioning built for sustainable fat loss and athletic grit.</p>
+              <div class="coach-tags">
+                <span>MetCon</span>
+                <span>Kettlebells</span>
+                <span>Endurance</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="coach-card">
+            <div class="coach-avatar" aria-hidden="true">MN</div>
+            <div class="coach-info">
+              <span class="coach-role">Olympic Lifting &amp; Mobility</span>
+              <h3>Maya Nair</h3>
+              <p>Brings precision technical cues for Olympic lifts alongside joint-longevity programming that keeps lifters injury-free.</p>
+              <div class="coach-tags">
+                <span>USAW-L2</span>
+                <span>Mobility</span>
+                <span>Rehab Prep</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Pricing Section -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-header center-header">
+          <span class="section-kicker">TRANSPARENT MEMBERSHIPS</span>
+          <h2 class="section-title">CHOOSE YOUR COMMITMENT</h2>
+          <div class="billing-toggle" role="group" aria-label="Billing Cycle">
+            <span class="billing-label active" id="labelMonthly">Monthly</span>
+            <button type="button" class="toggle-switch" id="billingToggle" aria-pressed="false" aria-label="Switch to Annual Billing">
+              <span class="toggle-knob"></span>
+            </button>
+            <span class="billing-label" id="labelAnnual">Annual <em class="save-badge">Save 20%</em></span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-head">
+              <h3>Foundation</h3>
+              <p>Full open-gym access for self-driven lifters.</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span>
+              <span class="value" data-monthly="49" data-annual="39">49</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="price-features">
+              <li>Unlimited Open Gym (5 AM – 11 PM)</li>
+              <li>12 Competition Squat Racks &amp; Turf</li>
+              <li>1 Onboarding Movement Screen</li>
+              <li>Locker Rooms &amp; Showers</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full" data-open-modal="membership" data-plan="Foundation ($49/mo)">
+              Choose Foundation
+            </button>
+          </article>
+
+          <article class="price-card featured">
+            <div class="popular-ribbon">MOST POPULAR</div>
+            <div class="price-head">
+              <h3>Performance</h3>
+              <p>Open gym plus unlimited coach-led group classes.</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span>
+              <span class="value" data-monthly="89" data-annual="71">89</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="price-features">
+              <li>Everything in Foundation</li>
+              <li>Unlimited Group Strength &amp; HIIT Classes</li>
+              <li>Infrared Sauna &amp; Cold Plunge Access</li>
+              <li>Monthly InBody Scan &amp; Goal Check-in</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-full" data-open-modal="membership" data-plan="Performance ($89/mo)">
+              Join Performance
+            </button>
+          </article>
+
+          <article class="price-card">
+            <div class="price-head">
+              <h3>Apex 1-on-1</h3>
+              <p>Dedicated personal coaching and custom nutrition.</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span>
+              <span class="value" data-monthly="179" data-annual="143">179</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="price-features">
+              <li>Everything in Performance</li>
+              <li>4 Private 1-on-1 Coaching Sessions / mo</li>
+              <li>Custom Periodized Training App Plan</li>
+              <li>Macro &amp; Recovery Blueprint + Guest Passes</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full" data-open-modal="membership" data-plan="Apex 1-on-1 ($179/mo)">
+              Go Apex
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <span class="section-kicker">VISIT RANJU GYM</span>
+          <h2 class="section-title">STEP ON THE FLOOR</h2>
+          <p>Drop in for a guided tour, meet Coach Ranju and the team, and claim your complimentary 7-day training pass.</p>
+
+          <div class="info-cards">
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <strong>428 Ironworks Avenue, Suite 100</strong>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Hours</span>
+              <strong>Mon–Sat: 5:00 AM – 11:00 PM | Sun: 6:00 AM – 8:00 PM</strong>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Direct Line</span>
+              <strong>+1 (555) 234-8900 • hello@ranjugym.com</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Send a Message or Book a Tour</h3>
+          <div class="form-row">
+            <div class="field">
+              <label for="contactName">Full Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Alex Rivera" required />
+            </div>
+            <div class="field">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" placeholder="alex@example.com" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="contactGoal">What are you looking for?</label>
+            <select id="contactGoal" name="goal">
+              <option value="7-Day Free Trial">7-Day Free Trial Pass</option>
+              <option value="Personal Training">1-on-1 Personal Coaching</option>
+              <option value="Group Classes">Group Strength &amp; HIIT Classes</option>
+              <option value="Facility Tour">Facility Tour &amp; Membership Info</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="contactMsg">Notes (Optional)</label>
+            <textarea id="contactMsg" name="message" rows="3" placeholder="Tell us your preferred training time or fitness goals..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Request Pass / Send Message</button>
+          <p class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <img src="assets/ranju-logo.svg" alt="Ranju Gym Logo" width="40" height="40" />
+          <div class="brand-text">
+            <span class="brand-name">RANJU GYM</span>
+            <span class="brand-tag">FORGE YOUR PRIME</span>
+          </div>
+        </a>
+        <p>Built for lifters, athletes, and anyone committed to becoming stronger than yesterday.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Train</h4>
+          <a href="#programs">Programs</a>
+          <a href="#schedule">Class Schedule</a>
+          <a href="#coaches">Coaches</a>
+        </div>
+        <div>
+          <h4>Membership</h4>
+          <a href="#pricing">Plans &amp; Pricing</a>
+          <a href="#goalFinder">Track Matcher</a>
+          <a href="#contact">Book a Tour</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="yearNow">2026</span> Ranju Gym. All rights reserved.</span>
+      <span>Strength • Conditioning • Recovery</span>
+    </div>
+  </footer>
+
+  <!-- Booking / Trial Modal -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-brand">
+        <img src="assets/ranju-logo.svg" alt="Ranju Gym Crest" width="38" height="38" />
+        <span class="section-kicker" id="modalKicker">RESERVE YOUR SPOT</span>
+      </div>
+      <h3 id="modalTitle">Claim Your Pass at Ranju Gym</h3>
+      <p class="modal-sub" id="modalSub">Lock in your selection and we will confirm your floor pass within minutes.</p>
+
+      <form id="modalForm" novalidate>
+        <div class="field">
+          <label for="modalPlan">Selected Plan / Class</label>
+          <input type="text" id="modalPlan" readonly />
+        </div>
+        <div class="field">
+          <label for="modalName">Your Name</label>
+          <input type="text" id="modalName" placeholder="Full name" required />
+        </div>
+        <div class="field">
+          <label for="modalPhone">Phone or Email</label>
+          <input type="text" id="modalPhone" placeholder="+1 (555) 000-0000 or email" required />
+        </div>
+        <div class="field">
+          <label for="modalTime">Preferred Time</label>
+          <select id="modalTime">
+            <option>Morning (5:30 AM – 10:00 AM)</option>
+            <option>Midday (11:00 AM – 3:00 PM)</option>
+            <option>Evening (4:30 PM – 9:00 PM)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+        <p class="form-feedback" id="modalFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

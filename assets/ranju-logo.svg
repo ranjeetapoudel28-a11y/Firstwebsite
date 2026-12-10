@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-labelledby="ranju-logo-title">
+  <title id="ranju-logo-title">Ranju Gym Crest Logo</title>
+  <defs>
+    <linearGradient id="ranju-flame" x1="16" y1="12" x2="104" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5E1A"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="ranju-steel" x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#111114"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagonal Shield Base -->
+  <path d="M60 6L108 32V88L60 114L12 88V32L60 6Z" fill="url(#ranju-steel)" stroke="url(#ranju-flame)" stroke-width="3.5"/>
+  <!-- Inner Geometric Ring -->
+  <path d="M60 16L99 37V83L60 104L21 83V37L60 16Z" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+  <!-- Barbell Top Accent -->
+  <rect x="30" y="34" width="6" height="14" rx="2" fill="url(#ranju-flame)"/>
+  <rect x="38" y="31" width="5" height="20" rx="2" fill="#F4F4F5"/>
+  <rect x="43" y="39" width="34" height="4" rx="2" fill="#A1A1AA"/>
+  <rect x="77" y="31" width="5" height="20" rx="2" fill="#F4F4F5"/>
+  <rect x="84" y="34" width="6" height="14" rx="2" fill="url(#ranju-flame)"/>
+  <!-- Bold Stylized R Monogram -->
+  <path d="M40 53H63C72.5 53 78.5 58.2 78.5 66.2C78.5 72.3 74.8 76.8 68.8 78.6L81 95H67.2L56.8 80H51.5V95H40V53ZM51.5 62.5V71.2H61.8C65.4 71.2 67.4 69.5 67.4 66.8C67.4 64.1 65.4 62.5 61.8 62.5H51.5Z" fill="#FAFAFA"/>
+  <!-- Diagonal Accent Slash -->
+  <path d="M67 80L81 95H73L60 80H67Z" fill="url(#ranju-flame)"/>
+</svg>
